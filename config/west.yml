@@ -4,6 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: badjeff
       url-base: https://github.com/badjeff
+    - name: braintimeException
+      url-base: https://github.com/braintimeException
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -18,6 +20,11 @@ manifest:
     # 2. Rate Limiter (crucial for stability over BLE)
     - name: zmk-input-processor-report-rate-limit
       remote: badjeff
+      revision: main
+
+    # 3. USB-MIDI Composite Driver
+    - name: zmk-usb-midi
+      remote: braintimeException
       revision: main
   self:
     path: config/
